@@ -1,0 +1,58 @@
+{
+  "kernel/acpi.c": {
+    "173": "[acpi] %u more CPUs not registered (MAX_CPUS=%u limit)\n",
+    "176": "[acpi] warning: max APIC ID = %u is beyond the 8-bit xAPIC range",
+    "177": " (%u and above); those CPUs cannot be started with xAPIC and need x2APIC\n"
+  },
+  "kernel/ata.c": {
+    "239": "[ata] read28 lba=%llu wait_started failed st=%02x err=%02x\n",
+    "248": "[ata] read28 lba=%llu wait_drq failed st=%02x err=%02x\n",
+    "511": "[ata] atapi_packet(READ CAPACITY) failed\n",
+    "529": "[ata] secondary ATAPI: block size %u is not 2048, skipping\n",
+    "550": "[ata] atapi_packet(READ10 lba=%lu) failed\n",
+    "734": "[ata] selftest dev=%d read last sector %llu failed\n",
+    "740": "[ata] selftest dev=%d write last sector %llu failed\n",
+    "746": "[ata] selftest dev=%d read back last sector %llu failed\n",
+    "754": "[ata] selftest dev=%d last sector %llu differs after write-back\n"
+  },
+  "kernel/lapic.c": {
+    "72": "[lapic] target APIC ID %u > %u (xAPIC limit), x2APIC required: ",
+    "73": "this IPI was dropped\n"
+  },
+  "kernel/pmm.c": {
+    "122": "[pmm] warning: physical memory %lluMB exceeds the HHDM coverage limit %lluMB; ",
+    "123": "only the first %lluMB will be used\n",
+    "159": "pmm: a %lluMB bitmap does not fit below 1GB (the bootloader must extend ",
+    "160": "HHDM coverage at boot, or use a sparse bitmap)\n",
+    "224": "pmm: cannot allocate refcount table for %llu pages (needs %lluMB of contiguous physical memory)\n"
+  },
+  "kernel/sched.c": {
+    "312": "[idle] BUG: hlt with IF=0 -- ",
+    "313": "VMware treats this as the guest having disabled the CPU\n"
+  },
+  "kernel/signal.c": {
+    "195": "[reynux] pid %u: user exception int=%u(sig %d) rip=%016p -> killed\n"
+  },
+  "kernel/smp.c": {
+    "61": "[smp] CPU count %u exceeds MAX_CPUS=%u, starting only the first %u\n",
+    "108": "[smp] cpu%u: cannot create idle thread (out of memory), stopping further AP startup\n",
+    "143": "[smp] cpu%u (apic %u) did not come online: %s (ESR %x->%x)\n",
+    "145": ["IPI rejected", "IPI delivered, but the AP never reported online"],
+    "152": " (%u AP(s) offline, %u attempted in total)",
+    "155": "[smp] hint: the three most common reasons an AP will not start --\n",
+    "156": "       1) ICR delivery-mode bits in the wrong place (must be bit 8..10)\n",
+    "157": "       2) the AP's EFER.NXE was never enabled (interrupts_init_ap not called)\n",
+    "158": "       3) the trampoline's long-mode selector is a DPL3 user segment in the kernel GDT\n"
+  },
+  "kernel/syscall.c": {
+    "356": "[blk] read failed: dev=%d lba=%llu count=%u atapi=%d\n"
+  },
+  "kernel/time.c": {
+    "96": "[time] timer callback pool is full (%u slots), request dropped; ",
+    "97": "further drops of the same kind will not be printed\n"
+  },
+  "kernel/vmm.c": {
+    "94": "[vmm] warning: HHDM has hit the PDPT limit of 512GB; ",
+    "95": "more physical memory cannot be mapped directly\n"
+  }
+}

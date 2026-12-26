@@ -1,0 +1,25 @@
+# 构建产物
+build/
+*.o
+*.bin
+*.elf
+*.iso
+*.img
+*.lst
+*.log
+*.vmdk
+*.vmem
+*.vmss
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 工作副本 / 恢复记录 / 素材
+_recover/
+_ppt_ro/
+smoke/
+art/
+
+# 开源字体缓存（genfont.py 首次运行自动下载）
+tools/fonts/
